@@ -11,4 +11,16 @@ if age >= 18:
         print('enter')
 else:
     print('no enter')
+level = 3
+print(5 >= level >= 1)
+a = 0
+b = 'hello'
+c = ""
+print(a == 0,b == 'hello',c == "")
+x = None
+y = 42
+print(x or y)           result 42
+username = ""
+defalut = 'guest'
+print(username or defalut)
 
