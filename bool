@@ -23,4 +23,7 @@ print(x or y)           result 42
 username = ""
 defalut = 'guest'
 print(username or defalut)
-
+print(True and False or True)
+print((True and False)or True)
+score = 75 
+print(100>=score>=60)
